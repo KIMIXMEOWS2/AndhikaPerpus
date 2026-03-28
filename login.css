@@ -1,0 +1,112 @@
+/* Import Font Futuristik */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Rajdhani', sans-serif;
+    background-color: #0d1117; /* Hitam Deep Space */
+    color: #e0e0e0;
+}
+
+/* Kotak Container Login */
+.container {
+    background: rgba(22, 27, 34, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #00d2ff; /* Border Biru Neon */
+    box-shadow: 0 0 25px rgba(0, 210, 255, 0.2);
+    width: 350px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #00d2ff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #8b949e;
+    font-weight: 600;
+}
+
+/* Input Field Ramping */
+input[type="text"], 
+input[type="password"] {
+    width: 100%;
+    /* Padding diperkecil: 8px (atas-bawah) dan 12px (kiri-kanan) */
+    padding: 8px 12px; 
+    margin-bottom: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(0, 210, 255, 0.3);
+    border-radius: 5px;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    outline: none;
+    transition: 0.3s;
+    /* Properti wajib agar padding tidak melebarkan kotak keluar kontainer */
+    box-sizing: border-box; 
+    /* Mengatur tinggi baris agar teks tepat di tengah */
+    line-height: 1.5; 
+}
+
+input:focus {
+    border-color: #00d2ff;
+    box-shadow: 0 0 10px rgba(0, 210, 255, 0.3);
+}
+
+/* Tombol Login */
+button {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #00d2ff;
+    color: #00d2ff;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #00d2ff;
+    color: #0d1117;
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.6);
+
+}
+/* Update Style Pesan Error agar lebih compact */
+.alert.error {
+    background: rgba(255, 77, 77, 0.1);
+    border: 1px solid #ff4d4d;
+    color: #ff4d4d;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    text-shadow: 0 0 5px rgba(255, 77, 77, 0.3);
+    /* Animasi getar */
+    animation: shake 0.3s ease-in-out;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
